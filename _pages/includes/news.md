@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 Two papers are accepted by AAAI 2027.
 - *2026.11*: 🎉 One paper is accepted by IJCV.
 - *2026.09*: 🎉 Three papers are accepted by NeurIPS 2026.
 - *2026.08*: 🎉 One paper is accepted by EMNLP 2026.
