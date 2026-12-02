@@ -13,6 +13,6 @@ My research interests mainly include **<i>Large Language/Vision Models, Generati
 
 I previously worked as a research intern at [Meta AI](https://www.meta.com/), [Amazon AWS AI Lab](https://www.amazon.science/), [Roblox AI](https://www.roblox.com/), [Tencent](https://www.tencent.com/), and work closely with [ByteDance Seed](https://seed.bytedance.com/en/).
 
-✉️  <b style="color:#1F3BB3">I'll be on the job market in 2027. Happy to connect about opportunities!</b>
+<!-- ✉️  <b style="color:#1F3BB3">I'll be on the job market in 2027. Happy to connect about opportunities!</b>  -->
 
 📌  I'm looking for undergraduate and graduate students for academic cooperation. Discussions are welcome!
