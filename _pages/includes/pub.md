@@ -16,7 +16,7 @@
 
 <div class="paper-box">
   <div class="paper-box-text">
-    <span class="report-tag">Tech Report</span> <a href="https://arxiv.org/abs/2607.08763">OpenCoF: Learning to Reason Through Video Generation</a>.<br>
+    <span class="conference-tag">NeurIPS 2026</span> <a href="https://arxiv.org/abs/2607.08763">OpenCoF: Learning to Reason Through Video Generation</a>.<br>
     Xinyan Chen*, <strong>Ziyu Guo</strong>*, Renrui Zhang, Dongzhi Jiang, Hongsheng Li.<br>
     [<a href="https://arxiv.org/pdf/2607.08763">PDF</a>] [<a href="https://github.com/xinyan-cxy/OpenCoF">Code</a>] [<a href="https://opencof.github.io/">WebPage</a>]
   </div>
@@ -51,7 +51,7 @@
 
 <div class="paper-box">
   <div class="paper-box-text">
-    <span class="report-tag">Tech Report</span> <a href="https://arxiv.org/pdf/2501.13926">Can We Generate Images with CoT? Let's Verify and Reinforce Image Generation Step by Step</a>.<br>
+    <span class="report-tag">IJCV</span> <a href="https://arxiv.org/pdf/2501.13926">Can We Generate Images with CoT? Let's Verify and Reinforce Image Generation Step by Step</a>.<br>
     <strong>Ziyu Guo</strong>*, Renrui Zhang*, Chengzhuo Tong*, Zhizheng Zhao*, Peng Gao, Hongsheng Li#, Pheng-Ann Heng#.<br>[<a href="https://arxiv.org/pdf/2501.13926">PDF</a>] [<a href="https://github.com/ZiyuGuo99/Image-Generation-CoT">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-2', this)">Show Figure</button>
   </div>
   <div class="paper-box-image-below" id="fig-2" style="display: none;">
@@ -83,7 +83,7 @@
 
 <div class="paper-box">
   <div class="paper-box-text">
-    <span class="conference-tag">arXiv 2026</span> <a href="https://arxiv.org/pdf/2605.15198">ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both</a>.<br>
+    <span class="conference-tag">NeurIPS 2026</span> <a href="https://arxiv.org/pdf/2605.15198">ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both</a>.<br>
     <strong>Ziyu Guo</strong>, Rain Liu, Xinyan Chen, Pheng-Ann Heng.<br>
     [<a href="https://arxiv.org/pdf/2605.15198">PDF</a>] [<a href="https://github.com/ZiyuGuo99/ATLAS">Code</a>] [<a href="https://atlas-oneword.github.io/">Webpage</a>]
   </div>
