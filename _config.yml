@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Ziyu Guo"
-description              : "Ph.D. Candidate at CUHK"
+description              : "Ph.D., CUHK"
 repository               : "ZiyuGuo99/ZiyuGuo99.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -24,7 +24,7 @@ author:
   name             : "Ziyu Guo"
   avatar           : "images/photo.jpg"
   bio              : 
-  location         : "Hong Kong S.A.R., China"
+  location         : "Bay Area, CA, USA"
   # employer         : "The Chinese University of Hong Kong"
   pubmed           : 
   googlescholar    : "https://scholar.google.com.hk/citations?user=S9GLetwAAAAJ"
