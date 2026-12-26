@@ -1,4 +1,4 @@
-# 📝 Publications
+# 📝 Selected Publications
 
 <!-- <div style="background-color: #f0f7ff; border-left: 4px solid #0066cc; padding: 12px 16px; margin-bottom: 20px; border-radius: 4px;">
   <strong>💡</strong> Click "Show Figure" to view the corresponding figure.
@@ -59,26 +59,6 @@
   </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">NeurIPS 2025</span> <a href="https://arxiv.org/pdf/2505.00703">T2I-R1: Reinforcing Image Generation with Collaborative Semantic-level and Token-level CoT</a>.<br>
-    Dongzhi Jiang*, <strong>Ziyu Guo</strong>*, Renrui Zhang*, Zhuofan Zong, Hao Li, Le Zhuo, Shilin Yan, Pheng-Ann Heng#, Hongsheng Li#.<br>[<a href="https://arxiv.org/pdf/2505.00703">PDF</a>] [<a href="https://github.com/CaraJ7/T2I-R1">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-3', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-3" style="display: none;">
-    <img src="images/papers/t2i-r1.png" alt="T2I-R1">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">NeurIPS 2025</span> <a href="https://arxiv.org/pdf/2505.17017">Delving into RL for Image Generation with CoT: A Study on DPO vs. GRPO</a>.<br>
-    Chengzhuo Tong*, <strong>Ziyu Guo</strong>*, Renrui Zhang*, Wenyu Shan*, Xinyu Wei, Zhenghao Xing, Hongsheng Li#, Pheng-Ann Heng#.<br>[<a href="https://arxiv.org/pdf/2505.17017">PDF</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-4', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-4" style="display: none;">
-    <img src="images/papers/delving.png" alt="Delving">
-  </div>
-</div>
-
 ## CoT Reasoning for Visual Understanding
 
 <div class="paper-box">
@@ -99,46 +79,6 @@
   </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICML 2025</span> <a href="https://arxiv.org/pdf/2502.09621">MME-CoT: Benchmarking Chain-of-Thought in Large Multimodal Models for Reasoning Quality, Robustness, and Efficiency</a>.<br>
-    Dongzhi Jiang*, Renrui Zhang*, <strong>Ziyu Guo</strong>, Yanwei Li, Yu Qi, Xinyan Chen, Liuhui Wang, Jianhan Jin, Claire Guo, Shen Yan, Bo Zhang, Chaoyou Fu, Peng Gao, Hongsheng Li#.<br>[<a href="https://arxiv.org/pdf/2502.09621">PDF</a>] [<a href="https://github.com/CaraJ7/MME-CoT">Code</a>] [<a href="https://mmecot.github.io/">Webpage</a>] [<a href="https://huggingface.co/datasets/CaraJ/MME-CoT">Benchmark</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-6', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-6" style="display: none;">
-    <img src="images/papers/mme-cot.png" alt="MME-CoT">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICLR 2025</span> <a href="https://arxiv.org/pdf/2407.08739">MAVIS: Mathematical Visual Instruction Tuning with an Automatic Data Engine</a>.<br>
-    Renrui Zhang, Xinyu Wei, Dongzhi Jiang, <strong>Ziyu Guo</strong>, Shicheng Li, Yichi Zhang, Chengzhuo Tong, Jiaming Liu, Aojun Zhou, Bin Wei, Shanghang Zhang, Peng Gao, Chunyuan Li, Hongsheng Li#.<br>[<a href="https://arxiv.org/pdf/2407.08739">PDF</a>] [<a href="https://github.com/ZrrSkywalker/MAVIS">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-7', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-7" style="display: none;">
-    <img src="images/papers/mavis.png" alt="MAVIS">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ECCV 2024</span> <a href="https://arxiv.org/pdf/2403.14624">MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?</a>.<br>
-    Renrui Zhang, Dongzhi Jiang, Yichi Zhang, Haokun Lin, <strong>Ziyu Guo</strong>, Pengshuo Qiu, Aojun Zhou, Pan Lu, Kai-Wei Chang, Yu Qiao, Peng Gao, Hongsheng Li.<br>[<a href="https://mathverse-cuhk.github.io/">Webpage</a>] [<a href="https://huggingface.co/datasets/AI4Math/MathVerse">Benchmark</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-8', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-8" style="display: none;">
-    <img src="images/papers/mathverse.png" alt="MathVerse">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICLR 2025</span> <a href="https://arxiv.org/pdf/2409.12959">MMSearch: Benchmarking the Potential of Large Models as Multi-modal Search Engines</a>.<br>
-    Dongzhi Jiang*, Renrui Zhang*, <strong>Ziyu Guo</strong>, Yanmin Wu, Jiayi Lei, Pengshuo Qiu, Pan Lu, Zehui Chen, Guanglu Song, Peng Gao, Yu Liu, Chunyuan Li, Hongsheng Li#.<br>[<a href="https://arxiv.org/pdf/2409.12959">PDF</a>] [<a href="https://github.com/CaraJ7/MMSearch">Code</a>] [<a href="https://mmsearch.github.io/">Webpage</a>] [<a href="https://huggingface.co/datasets/CaraJ/MMSearch">Dataset</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-9', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-9" style="display: none;">
-    <img src="images/papers/teaser.png" alt="MMSearch">
-  </div>
-</div>
-
 ## 3D Large Models
 
 <div class="paper-box">
@@ -148,16 +88,6 @@
   </div>
   <div class="paper-box-image-below" id="fig-10" style="display: none;">
     <img src="images/papers/pointbind.png" alt="Point-Bind">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICLR 2026</span> <a href="https://arxiv.org/abs/2502.09620">Exploring the Potential of Encoder-free Architectures in 3D LMMs</a>.<br>
-    Yiwen Tang*, <strong>Ziyu Guo</strong>*, Zhuhao Wang*, Renrui Zhang, Qizhi Chen, Junli Liu, Delin Qu, Zhigang Wang, Dong Wang, Xuelong Li, Bin Zhao.<br>[<a href="https://arxiv.org/abs/2502.09620">PDF</a>] [<a href="https://github.com/Ivan-Tang-3D/ENEL">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-11', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-11" style="display: none;">
-    <img src="images/papers/enel.png" alt="Encoder-free">
   </div>
 </div>
 
@@ -181,16 +111,6 @@
   </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">NeurIPS 2022</span> <a href="https://arxiv.org/pdf/2205.14401.pdf">Point-M2AE: Multi-scale Masked Autoencoders for Hierarchical Point Cloud Pre-training</a>.<br>
-    Renrui Zhang, <strong>Ziyu Guo</strong>, Rongyao Fang, Bin Zhao, Dong Wang, Yu Qiao, Hongsheng Li, Peng Gao#.<br>[<a href="https://arxiv.org/pdf/2205.14401.pdf">PDF</a>] [<a href="https://github.com/ZrrSkywalker/Point-M2AE">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-14', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-14" style="display: none;">
-    <img src="images/papers/pointm2ae.png" alt="Point-M2AE">
-  </div>
-</div>
-
 ## 3D & Multi-modality Learning
 
 <div class="paper-box">
@@ -203,15 +123,6 @@
   </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICLR 2024</span> <a href="https://arxiv.org/pdf/2305.03048.pdf">Personalize Segment Anything Model with One Shot</a>.<br>
-    Renrui Zhang, Zhengkai Jiang*, <strong>Ziyu Guo</strong>*, Shilin Yan, Junting Pan, Hao Dong, Peng Gao, Hongsheng Li#.<br>[<a href="https://arxiv.org/pdf/2305.03048.pdf">PDF</a>] [<a href="https://github.com/ZrrSkywalker/Personalize-SAM">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-16', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-16" style="display: none;">
-    <img src="images/papers/persam.png" alt="PerSAM">
-  </div>
-</div>
 
 <div class="paper-box">
   <div class="paper-box-text">
@@ -233,27 +144,16 @@
   </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">IJCAI 2023</span> <a href="https://arxiv.org/pdf/2302.14007">Joint-MAE: 2D-3D Joint Masked Autoencoders for 3D Point Cloud Pre-training</a>.<br>
-    <strong>Ziyu Guo</strong>*, Renrui Zhang*, Longtian Qiu, Xianzhi Li#, Pheng-Ann Heng.<br>[<a href="https://arxiv.org/pdf/2302.14007">PDF</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-19', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-19" style="display: none;">
-    <img src="images/papers/jointmae.png" alt="Joint-MAE">
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">WACV 2023</span> <a href="https://arxiv.org/pdf/2303.00703.pdf">Nearest Neighbors Meet Deep Neural Networks for Point Cloud Analysis</a>.<br>
-    Renrui Zhang, Liuhui Wang, <strong>Ziyu Guo</strong>, Jianbo Shi#.<br>[<a href="https://arxiv.org/pdf/2303.00703.pdf">PDF</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-20', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-20" style="display: none;">
-    <img src="images/papers/wacv.png" alt="WACV">
-  </div>
-</div>
 
 ## Embodied AI
+
+<div class="paper-box">
+  <div class="paper-box-text">
+    <span class="conference-tag">ICML 2026</span> <a href="https://arxiv.org/abs/2410.15396">BEAR: Benchmarking and Enhancing Multimodal Language Models for Atomic Embodied Capabilities</a>.<br>
+    Yu Qi*, Haibo Zhao*, <strong>Ziyu Guo*</strong>, Siyuan Ma, Ziyan Chen, Yaokun Han, Renrui Zhang, Zitiantao Lin, Shiji Xin, Yijian Huang, Kai Cheng, Peiheng Wang, Jiazheng Liu, Jiayi Zhang, Yizhe Zhu, Wenqing Wang, Yiran Qin, Xupeng Zhu, Haojie Huang, Lawson LS Wong.<br>
+  </div>
+</div>
+
 
 <div class="paper-box">
   <div class="paper-box-text">
@@ -267,14 +167,6 @@
   <div class="paper-box-text">
     <span class="conference-tag">ICML 2026 Spotlight</span> <a href="#">LaST0: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model</a>.<br>
     Zhuoyang Liu, Jiaming Liu, Hao Chen, Jiale Yu, <strong>Ziyu Guo</strong>, Chengkai Hou, Chenyang Gu, Xiangju Mi, Renrui Zhang, Kun Wu, Zhengping Che, Jian Tang, Pheng-Ann Heng, Shanghang Zhang.<br>
-  </div>
-</div>
-
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICML 2026</span> <a href="https://arxiv.org/abs/2410.15396">BEAR: Benchmarking and Enhancing Multimodal Language Models for Atomic Embodied Capabilities</a>.<br>
-    Yu Qi*, Haibo Zhao*, <strong>Ziyu Guo*</strong>, Siyuan Ma, Ziyan Chen, Yaokun Han, Renrui Zhang, Zitiantao Lin, Shiji Xin, Yijian Huang, Kai Cheng, Peiheng Wang, Jiazheng Liu, Jiayi Zhang, Yizhe Zhu, Wenqing Wang, Yiran Qin, Xupeng Zhu, Haojie Huang, Lawson LS Wong.<br>
   </div>
 </div>
 
