@@ -8,14 +8,6 @@
 
 <div class="paper-box">
   <div class="paper-box-text">
-    <span class="report-tag">Tech Report</span> <a href="https://arxiv.org/abs/2607.27380">VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System</a>.<br>
-    Haodong Li, Tianfei Ren, Xiaoxiao Ma, Chunmei Qing, Zhen Fang, Sipeng He, <strong>Ziyu Guo</strong>, Haoyu Wu, Juanxi Tian, Yihang Zou, Ruichuan An, Dongzhi Jiang, Boxue Yang, Ji Xie, Xu Huang, Wenhao Yan, Jialv Zou, Zhengrong Yue, Yaxin Luo, Xiaotong Li, Yuzhu Wang, Junyan Ye, Jinjing Zhao, Zehui Chen, Lin Chen, Renye Yan, Feng Zhao, Pheng-Ann Heng.<br>
-    [<a href="https://arxiv.org/pdf/2607.27380">PDF</a>] [<a href="https://github.com/micky-li-hd/VideoCoCo">Code</a>]
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
     <span class="conference-tag">NeurIPS 2026</span> <a href="https://arxiv.org/abs/2607.08763">OpenCoF: Learning to Reason Through Video Generation</a>.<br>
     Xinyan Chen*, <strong>Ziyu Guo</strong>*, Renrui Zhang, Dongzhi Jiang, Hongsheng Li.<br>
     [<a href="https://arxiv.org/pdf/2607.08763">PDF</a>] [<a href="https://github.com/xinyan-cxy/OpenCoF">Code</a>] [<a href="https://opencof.github.io/">WebPage</a>]
@@ -48,6 +40,16 @@
     <img src="images/papers/video-cof.jpg" alt="MME-CoF">
   </div>
 </div>
+
+
+<div class="paper-box">
+  <div class="paper-box-text">
+    <span class="report-tag">Tech Report</span> <a href="https://arxiv.org/abs/2607.27380">VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System</a>.<br>
+    Haodong Li, Tianfei Ren, Xiaoxiao Ma, Chunmei Qing, Zhen Fang, Sipeng He, <strong>Ziyu Guo</strong>, Haoyu Wu, Juanxi Tian, Yihang Zou, Ruichuan An, Dongzhi Jiang, Boxue Yang, Ji Xie, Xu Huang, Wenhao Yan, Jialv Zou, Zhengrong Yue, Yaxin Luo, Xiaotong Li, Yuzhu Wang, Junyan Ye, Jinjing Zhao, Zehui Chen, Lin Chen, Renye Yan, Feng Zhao, Pheng-Ann Heng.<br>
+    [<a href="https://arxiv.org/pdf/2607.27380">PDF</a>] [<a href="https://github.com/micky-li-hd/VideoCoCo">Code</a>]
+  </div>
+</div>
+
 
 <div class="paper-box">
   <div class="paper-box-text">
