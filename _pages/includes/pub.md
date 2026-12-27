@@ -105,7 +105,6 @@
   </div>
 </div>
 
-
 <div class="paper-box">
   <div class="paper-box-text">
     <span class="conference-tag">ICCV 2025</span> <a href="https://arxiv.org/pdf/2503.21775">StyleMotif: Multi-Modal Motion Stylization using Style-Content Cross Fusion</a>.<br>
@@ -113,17 +112,6 @@
   </div>
   <div class="paper-box-image-below" id="fig-15" style="display: none;">
     <img src="images/papers/stylemotif.png" alt="StyleMotif">
-  </div>
-</div>
-
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">ICCV 2023</span> <a href="https://arxiv.org/pdf/2303.16894.pdf">ViewRefer: Grasp the Multi-view Knowledge for 3D Visual Grounding with GPT and Prototype Guidance</a>.<br>
-    <strong>Ziyu Guo</strong>*, Yiwen Tang*, Renrui Zhang*, Dong Wang, Zhigang Wang, Bin Zhao.<br>[<a href="https://arxiv.org/pdf/2303.16894.pdf">PDF</a>] [<a href="https://github.com/Ivan-Tang-3D/ViewRefer3D">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-17', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-17" style="display: none;">
-    <img src="images/papers/viewrefer.png" alt="ViewRefer">
   </div>
 </div>
 
