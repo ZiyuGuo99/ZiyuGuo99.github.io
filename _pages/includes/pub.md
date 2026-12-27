@@ -21,15 +21,6 @@
       </div>
 </div>
 
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">CVPR 2026</span> <a href="https://arxiv.org/abs/2511.16671">Thinking-while-Generating: Interleaving Textual Reasoning throughout Visual Generation</a>.<br>
-    <strong>Ziyu Guo</strong>*, Renrui Zhang†*, Hongyu Li*, Manyuan Zhang†, Xinyan Chen, Sifan Wang, Yan Feng, Peng Pei, Pheng-Ann Heng.<br>[<a href="https://arxiv.org/abs/2511.16671">PDF</a>] [<a href="https://github.com/ZiyuGuo99/Thinking-while-Generating">Code</a>] [<a href="https://think-while-gen.github.io/">WebPage</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-twig', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-twig" style="display: none;">
-    <img src="images/papers/twig.png" alt="Thinking-while-Generating">
-  </div>
-</div>
 
 <div class="paper-box">
   <div class="paper-box-text">
@@ -81,7 +72,8 @@
   </div>
 </div>
 
-## 3D Large Models
+
+## 3D & Multi-modality Learning
 
 <div class="paper-box">
   <div class="paper-box-text">
@@ -113,7 +105,6 @@
   </div>
 </div>
 
-## 3D & Multi-modality Learning
 
 <div class="paper-box">
   <div class="paper-box-text">
@@ -135,17 +126,6 @@
     <img src="images/papers/viewrefer.png" alt="ViewRefer">
   </div>
 </div>
-
-<div class="paper-box">
-  <div class="paper-box-text">
-    <span class="conference-tag">AAAI 2023</span> <a href="https://ojs.aaai.org/index.php/AAAI/article/view/25152/24924">CALIP: Zero-Shot Enhancement of CLIP with Non-Parametric Attention</a>.<br>
-    <strong>Ziyu Guo</strong>*, Renrui Zhang*, Longtian Qiu*, Xupeng Miao, Bin Cui#.<br>[<a href="https://ojs.aaai.org/index.php/AAAI/article/view/25152/24924">PDF</a>] [<a href="https://github.com/ZiyuGuo99/CALIP">Code</a>] <button class="show-figure-btn" onclick="toggleFigure('fig-18', this)">Show Figure</button>
-  </div>
-  <div class="paper-box-image-below" id="fig-18" style="display: none;">
-    <img src="images/papers/calip.png" alt="CALIP">
-  </div>
-</div>
-
 
 ## Embodied AI
 
